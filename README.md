@@ -117,16 +117,6 @@ Tasks:
 
 ---
 
-## Demo Video
-
-Add a short demonstration video (2–5 minutes) showing:
-
-* User signup and login
-* Task creation
-* Task status updates
-* Dashboard overview
-
----
 
 ## Assumptions and Notes
 
