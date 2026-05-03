@@ -2,9 +2,6 @@
 
 A full-stack web application for managing tasks, assigning responsibilities, and tracking progress with role-based access control.
 
-## Repository
-
-https://github.com/your-username/team-task-manager
 
 ---
 
